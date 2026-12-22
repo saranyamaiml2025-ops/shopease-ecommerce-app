@@ -100,8 +100,8 @@ function App() {
           <div className="product-grid">
             {products.map((product) => (
               <article className="product-card" key={product.id}>
-                <div className="product-image">{product.emoji}</div>
-                <p className="category">{product.category}</p>
+                <div className="product-image">🛍️</div>
+             <p className="category">Popular Product</p>
                 <h3>{product.name}</h3>
                 <div className="product-bottom">
                   <strong>₹{product.price.toLocaleString("en-IN")}</strong>
