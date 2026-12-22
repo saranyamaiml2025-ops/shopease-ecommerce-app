@@ -10,7 +10,10 @@ function App() {
     fetch("https://shopease-api-weqa.onrender.com/api/products")
       .then((response) => response.json())
       .then((data) => setProducts(data))
-      .catch((error) => console.error("Product loading error:", error));
+      .catch((error) => {
+  console.error("Product loading error:", error);
+  alert("Products loading failed!");
+});
   }, []);
   const [cart, setCart] = useState([]);
   const [showCart, setShowCart] = useState(false);
